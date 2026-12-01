@@ -1,6 +1,18 @@
-# 📊 Smart Financial Ratio Analyzer
+<div align="center">
 
-An AI-powered financial statement analyzer that uses Google's Gemini AI to extract data from images and calculate comprehensive financial ratios with multi-year and multi-file support.
+<img src="./profile/hero.svg" alt="Smart Financial Ratio Analyzer — make the numbers speak" width="100%" />
+
+### Turn statement images into a clearer view of financial health.
+
+**Extract → validate → compare → report**
+
+[Capabilities](#-features) · [Workflow](#-usage-guide) · [Setup](#-getting-started) · [Configuration](#-configuration)
+
+</div>
+
+An AI-assisted financial analysis tool that extracts data from statement images, combines multi-page and multi-year inputs, calculates core ratios, and creates report-ready comparisons.
+
+---
 
 ## ✨ Features
 
